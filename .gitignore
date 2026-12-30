@@ -19,3 +19,24 @@ __pycache__/
 *.pem
 *.key
 .env*
+
+# Local research inputs and sensitive artifacts (defense in depth)
+*.apk
+*.aab
+*.log
+*.raw
+*.dump
+*.kwi
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.sqlite3
+*.tar
+*.gz
+*.xz
+*.7z
+*.bak
+/evidence/
+/captures/
+/vendor/
