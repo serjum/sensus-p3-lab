@@ -1,0 +1,9 @@
+# Contributing
+
+Contributions in English are welcome: original analysis, public source references, reproducible synthetic tests, corrections, and safely shareable summaries. Distinguish P3 Sensus Connect from earlier RTI/Connected Touch and SPA/CMA. Give model year, hardware family and software variant only where verified and non-identifying.
+
+Do not attach vehicle identifiers, raw captures, OEM binaries/scripts/media, secrets, credentials, personal details, protected-content material, flashing packages, or private storage links. Do not submit steps to bypass security or safety controls. If uncertain, do not upload; ask about acceptable evidence format first.
+
+Document source provenance and evidence level: public source, static observation, synthetic test, or independently confirmed empirical observation. Acknowledge negative and incomplete results. Do not claim that an OEM feature is a public API.
+
+Run `make verify` for the included offline components. No external dependencies or hardware are required for the test suite. Maintainer approval is required before changing publication scope or licensing.

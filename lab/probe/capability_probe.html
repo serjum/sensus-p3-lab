@@ -1,0 +1,47 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+ "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <title>Sensus P3 offline capability probe</title>
+</head>
+<body bgcolor="#18222c" text="#ffffff">
+  <h2>Sensus P3 capability probe</h2>
+  <p>Research only. No vehicle readings or diagnostic requests.</p>
+  <p>JavaScript: <strong id="js">NOT RUN</strong></p>
+  <p>Standard vehicle interface name: <strong id="vehicle">NOT CHECKED</strong></p>
+  <p>Standard geolocation interface name: <strong id="geo">NOT CHECKED</strong></p>
+  <p>Presence is not permission, data availability, or evidence of a supported API.</p>
+  <p>Absence does not rule out a different interface in OEM applications.</p>
+  <noscript><p>JavaScript is disabled or unsupported.</p></noscript>
+  <script type="text/javascript">
+    (function () {
+      function show(id, value) {
+        var item = document.getElementById(id);
+        if (item) {
+          item.innerHTML = value;
+        }
+      }
+
+      // Membership only. Never evaluate, enumerate or call the API objects.
+      function presence(name) {
+        if (typeof navigator === "undefined" || navigator === null) {
+          return "UNAVAILABLE";
+        }
+        try {
+          return name in navigator ? "PRESENT" : "ABSENT";
+        } catch (error) {
+          return "UNKNOWN";
+        }
+      }
+
+      if (typeof document === "undefined" || !document.getElementById) {
+        return;
+      }
+      show("js", "RUN");
+      show("vehicle", presence("vehicle"));
+      show("geo", presence("geolocation"));
+    }());
+  </script>
+</body>
+</html>
