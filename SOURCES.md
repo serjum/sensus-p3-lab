@@ -19,5 +19,9 @@ References used in the original research. Links point to external documentation,
 - [jQuery 1.8.3 announcement](https://blog.jquery.com/2012/11/13/jquery-1-8-3-released/) — version corroboration, not binary equality.
 - Community comparators: [comparative research](docs/comparative-research.md).
 
+## Community donor lead
+- [Volvo V40 Club](https://www.volvov40club.com/): V40 hard-drive removal and backup discussion, thread 22873, page 3, post #42 (2023-08-10), as indexed by the independent research below. The original post was not independently retrieved.
+- [aoihu](https://github.com/venraij/aoihu), online-artifact research record b4, pinned commit `b5087ea7f77c9fc16c7b496a8a4e12c886911ad8`: reports a MEGA-hosted approximately 3.75 GB backup for a 2016 V40 Sensus Connect unit. Its authors did not download the object. This is a provenance lead, not a verified copy, an authorization to redistribute, or proof of the reported storage format. Direct archive links and access-control information are deliberately excluded.
+
 ## Private artifact findings
 Reported in aggregate only; original files and identifying metadata remain private. They are not available in this repository, so independent reproduction requires independently authorized equivalent materials. No claims of independent restoration or exact donor-to-installed equivalence.
