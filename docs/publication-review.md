@@ -14,6 +14,7 @@ This is a curated research preview rather than a mirror of an internal project. 
 ## Release boundary
 
 - The initial tools are self-contained desktop experiments and offline file/CSV readers. Advanced archive-specific lookup, capture, forwarding and live USB-session tooling are withheld pending a separate review of their scope, output privacy and safety properties.
+- A follow-up review separated a generic Lua 5.1 structural parser from donor-specific catalog/runtime tooling. The public-preview variant emits only aggregate counts, not source names, string values or individual identifiers. Archive-specific selectors, detailed symbol reports, and image extraction remain withheld; this avoids propagating private provenance and unnecessary collection surfaces. No new donor or vehicle test was performed.
 - No original evidence, identifying metadata, third-party firmware, application source, private links or previous repository history is included.
 - Check the complete tracked tree (including history), documentation links, test results, third-party rights and licensing before changing visibility. Automated scans are screening aids, not a guarantee of safe disclosure.
 - Licensing and the final public release require maintainer approval. A private staging repository is not approval to publish it.
