@@ -4,6 +4,8 @@
 
 A logical donor inventory contains 55,374 entries in several HDD-named data groups. It is not a sector image, not proof of disk geometry, and not independent proof of full restoration. The local manual domain accounts for 54,241 entries. Available ordinary content metadata reconciles the member count and 85 model/locale combinations. Metadata associated with authenticity/integrity exists, but its scope, enforcement and trust model are not established. Protected container content was not accessed.
 
+A [community donor lead](../SOURCES.md#community-donor-lead) describes a 2016 V40 backup as a raw disk image. The inspected inventory instead describes a logical fileset. Its reported compressed size is broadly consistent with the earlier lead, but byte-for-byte identity, complete disk coverage, exact hardware/software revision and redistribution rights have not been established. The source chain is credited without distributing the archive.
+
 ## Navigation assets
 
 Static examination of resource containers established indexed references into compressed graphics streams and an image resource with 32 JPEGs. Ordinary localization/resource SQLite databases passed structural checks. These findings describe data formats and are not evidence of a general executable loader.
