@@ -4,7 +4,8 @@
 |---|---|
 | Platform baseline and public references | Initial research complete; exact installed variant unresolved |
 | Local web runtime and stock host interface | Positive static references; contract and permission unresolved |
-| Native navigation and message semantics | Static structural research; live semantics unresolved |
+| Native navigation and message semantics | Stock DLL identity refined through embedded version metadata; live semantics unresolved |
+| [Navigation HMI resources](docs/navigation-resource-formats.md) | Seven-file group structurally classified; renderer and loader unresolved |
 | MCA and service-media format research | Data distribution evidence; no application loader established |
 | Original app connectivity | Prior normal-use observation; no payload or authorization established |
 | Synthetic desktop lab | Implemented and tested with mock data |
