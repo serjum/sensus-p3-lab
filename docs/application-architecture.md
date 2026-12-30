@@ -10,13 +10,15 @@ Seven sampled stock pages declare an OEM host object. The inspected stock source
 
 The local content domain has distinct version and compatibility metadata. It is managed content, not an established app loader.
 
-A subsequent inventory comparison found recurring entry pages across all 85 model/locale combinations. Some entry-page sizes agree across model variants while category and search content differ. Size equality alone does not demonstrate identical source or execution privileges. Development-named artifacts observed in the listing were not executed and do not establish a supported debug interface.
+A subsequent inventory comparison found recurring entry pages across all 85 model/locale combinations. Direct offline comparison of four corresponding entry pages from V40 and V60 Plug-in Hybrid content in one locale found two byte-identical pairs. All four pairs have the same ordered JavaScript and CSS references, OEM host-object declarations and parsed event-handler attributes. This supports a shared stock UI shell with model-specific content, not a universal ABI or permission to invoke the host from custom pages. The remaining model/locale combinations were inventory-checked only. Development-named artifacts observed in the listing were not executed and do not establish a supported debug interface.
 
 ## Native navigation
 
-A separately inspected navigation component is a PE32 SH-4 executable targeting a Windows CE subsystem; it includes Lua 5.1-family markers. Structural inspection of 189 Lua modules completed successfully. Static references indicate categories of navigation/vehicle messages, including position, speed and gear-related names. They do not establish signal semantics, provenance, live readings, or a callable external interface.
+A separately inspected native navigation DLL is PE32 SH-4 and targets a Windows CE subsystem; it includes Lua 5.1-family markers. Its embedded standard version metadata identifies the product as MCA Internet Map and the company as HERE. This is embedded self-identification, not independent verification of vendor provenance or a standalone installable app. Structural inspection of 189 Lua modules completed successfully. Static references indicate categories of navigation/vehicle messages, including position, speed and gear-related names. They do not establish signal semantics, provenance, live readings, or a callable external interface.
 
 A further classification distinguished table-key reads and assignments from mere strings. Gear-related and speed-related references occur in listener code; latitude and longitude each appear in 20 modules. These are stronger static data-use observations, but cannot establish live source, freshness, or authorization. A separate fixed-marker check of the navigation binary did not find the sampled browser-host interface references, with positive controls present. This negative evidence is limited to the inspected component and encodings; it does not rule out other modules, imports or runtime bindings.
+
+A separate navigation HMI resource group is also internally coherent: the binary screen resource references indexed symbols, images and localization data; its image-reference count matches the companion image index. See [navigation resource formats](navigation-resource-formats.md). These resources are not evidence of an executable loader or a shared runtime with DiBA or the native navigation DLL.
 
 ## Cloud apps and browser
 

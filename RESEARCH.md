@@ -11,8 +11,9 @@ There is positive evidence of two distinct original application integration mech
 | Lawfully supplied logical donor inventory | 55,374 files; distinct local manual and native navigation assets | Not a raw disk image, not a verified match to every P3 car |
 | Selected local web sample | 20/20 ZIP CRC and inventory sizes matched; seven pages reference an OEM host object | Original bytes not redistributed; no third-party privilege inferred |
 | Manual configuration | 85 model/locale combinations; 54,241 file count reconciled | Content metadata, not a general application manifest |
-| Native component | PE32 SH-4, CE-target 5.0; Lua 5.1 family; 189/189 structurally parsed chunks | No live signal values or whole-system OS conclusion |
-| Navigation assets | Resource-index and image/container observations, SQLite integrity checks | No executable install mechanism |
+| Native component | Embedded PE version metadata identifies MCA Internet Map and HERE; PE32 SH-4 DLL, CE-target 5.0; 189/189 structurally parsed Lua chunks | Embedded self-identification, not independent vendor verification or a live interface |
+| Navigation assets | Resource-index and image/container observations, SQLite integrity checks; a seven-file navigation resource group structurally reconciled | Original archive bytes and runtime not independently verified |
+| [Navigation HMI containers](docs/navigation-resource-formats.md) | 1,192 active symbol records, 760/760 indexed images validated, 31 localization blocks with 2,106 identifiers | Resource architecture, not an executable, app loader or public API |
 | Original app connectivity | Stock online radio observed in scoped normal use; browser limitations; encrypted communication | No payload inspection or backend authorization inferred |
 | Original MCA map package | 7,273 source records reconciled against fragments and 281 data targets | Data-only evidence, no executable deployment demonstrated |
 | Static desktop prototype | Original HTML4-first dashboard and membership-only capability checks | Fabricated values; not a NetFront or hardware validation |
