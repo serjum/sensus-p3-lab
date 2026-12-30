@@ -33,4 +33,8 @@ Other tools inspect bounded local files or aggregate existing offline CSV data. 
 
 Research snapshot: 2026-12-30. Community review is welcome. No installation or vehicle experiment is proposed by this repository.
 
-Publication and licensing are pending maintainer review. No third-party source or proprietary firmware is distributed.
+## License and disclaimer
+
+The original project code and documentation are available under the [MIT License](LICENSE). Third-party products, trademarks and referenced materials are not licensed by this project; no third-party source or proprietary firmware is distributed.
+
+The separate [research disclaimer](DISCLAIMER.md) explains the project's limitations and safety context; it does not add conditions to the MIT License. Public release remains subject to separate maintainer approval.
