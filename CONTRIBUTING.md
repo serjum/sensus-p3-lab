@@ -6,4 +6,4 @@ Do not attach vehicle identifiers, raw captures, OEM binaries/scripts/media, sec
 
 Document source provenance and evidence level: public source, static observation, synthetic test, or independently confirmed empirical observation. Acknowledge negative and incomplete results. Do not claim that an OEM feature is a public API.
 
-Run `make verify` for the included offline components. No external dependencies or hardware are required for the test suite. Maintainer approval is required before changing publication scope or licensing.
+Run `make verify` for the included offline components. No external dependencies or hardware are required for the test suite. Submit only original contributions, or material you have the right to contribute under the [MIT License](LICENSE). Contributions are intended to be licensed under MIT. Maintainer approval is required before changing publication scope or licensing.
