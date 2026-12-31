@@ -1,4 +1,4 @@
-# Research status — 2026-12-30
+# Research status — 2026-12-31
 
 ## Result
 
@@ -15,6 +15,7 @@ There is positive evidence of two distinct original application integration mech
 | Host and message evidence | 11 matching OEM object declarations; 189/189 Lua relative path/size matches; 44 message-category labels predominantly constants | No host implementation, callable API or real-car data established |
 | Navigation assets | Resource-index and image/container observations, SQLite integrity checks; a seven-file navigation resource group structurally reconciled | Original archive bytes and runtime not independently verified |
 | [Navigation HMI containers](docs/navigation-resource-formats.md) | 1,192 active symbol records, 760/760 indexed images validated, 31 localization blocks with 2,106 identifiers | Resource architecture, not an executable, app loader or public API |
+| [Shared localization](docs/navigation-resource-formats.md#shared-localization-material) | 727/989 common Internet Maps IDs; 8,673/9,451 best-match translation cells | Shared content, not a demonstrated shared executable or SDK |
 | Original app connectivity | Stock online radio observed in scoped normal use; browser limitations; encrypted communication | No payload inspection or backend authorization inferred |
 | Original MCA map package | 7,273 source records reconciled against fragments and 281 data targets | Data-only evidence, no executable deployment demonstrated |
 | Static desktop prototype | Original HTML4-first dashboard and membership-only capability checks | Fabricated values; not a NetFront or hardware validation |
