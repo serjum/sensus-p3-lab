@@ -16,6 +16,8 @@ A follow-up comparison of eleven stock page declarations found the same named ho
 
 Seven stock-specific JavaScript files use classic DOM access (all seven) and keyboard-event properties (five); fixed modern API and syntax markers were absent in this bounded sample. The general-purpose jQuery library was excluded. This supports a conservative HTML4-first prototype, not proof of browser support or incompatibility for any particular API.
 
+A bounded static link audit of twelve ordinary pages and six stylesheets found 243 literal references: 236 resolved exactly against the logical inventory, two were intra-page fragments and five stylesheet assets did not resolve. All 85 desktop selector links resolve to inventoried model/locale entry pages. The inspected search index contains 527 distinct article identifiers that all match local filenames. The five missing stylesheet assets may be stale or optional references; this is not a rendering or completeness test. Across 17 matching locales, V40 and V60 Plug-in Hybrid main and splash pages have equal declared lengths; only the two directly sampled pairs establish byte identity. Their model-specific article identifiers overlap only partially.
+
 ## Native navigation
 
 A separately inspected native navigation DLL is PE32 SH-4 and targets a Windows CE subsystem; it includes Lua 5.1-family markers. Its embedded standard version metadata identifies the product as MCA Internet Map and the company as HERE. This is embedded self-identification, not independent verification of vendor provenance or a standalone installable app. Structural inspection of 189 Lua modules completed successfully. Static references indicate categories of navigation/vehicle messages, including position, speed and gear-related names. They do not establish signal semantics, provenance, live readings, or a callable external interface.
@@ -25,6 +27,8 @@ A further classification distinguished table-key reads and assignments from mere
 A separate navigation HMI resource group is also internally coherent: the binary screen resource references indexed symbols, images and localization data; its image-reference count matches the companion image index. See [navigation resource formats](navigation-resource-formats.md). These resources are not evidence of an executable loader or a shared runtime with DiBA or the native navigation DLL.
 
 All 189 catalogued Lua modules reconcile individually by relative path and declared size against the logical inventory. Of 44 message-category labels, 43 occur in one module each; the aggregate references are 45 constants, 44 loaded constants and one table-key read. These labels are not 44 demonstrated callable APIs. The native DLL has three named exports with executable targets, none matching the checked standard NPAPI/COM entry names; this does not exclude proprietary bindings. The previously identified field reads support navigation-internal data use only.
+
+A second bounded PE import-table check reconciled 395 import slots in six libraries: 44 named network-related imports and 351 ordinal-only imports (283 core platform and 68 graphics). This supports a native component with graphics and networking dependencies. Neither live communication nor a running local service, a shared browser interface or an authorized external API is established by the import table.
 
 ## Cloud apps and browser
 
