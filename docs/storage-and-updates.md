@@ -16,6 +16,8 @@ Static examination of resource containers established indexed references into co
 
 The original map package inventory and metadata show a segmented data distribution mechanism. 7,273 source records reconciled against fragment names and sizes; 281 targets reconciled against declared expanded totals. A small original sample was checked locally and ten gzip members decompressed with CRC verification. Recognizable manifest and component categories are data-update evidence only. No modified package has been generated or accepted by a unit.
 
+A second-pass inventory analysis found that 6,992 of 7,273 source records declare the same expanded size. All four small members in an application-named group were classified as data/configuration after ordinary gzip decompression, not as executables or an app manifest. This is consistent with segmented navigation and related data distribution; the other payloads were not fully decompressed or classified, and no claim about actual update-parser behavior or package acceptance follows. A full read-only gzip integrity and expanded-size audit of an independently authorized original package would improve evidence coverage without constructing output files or modified media.
+
 The SPA VBF-based app ecosystem is different. A shared base filename or supplier does not make the packaging mechanisms equivalent.
 
 ## Authorized service media
