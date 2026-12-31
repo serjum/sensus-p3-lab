@@ -30,6 +30,10 @@ All 189 catalogued Lua modules reconcile individually by relative path and decla
 
 A second bounded PE import-table check reconciled 395 import slots in six libraries: 44 named network-related imports and 351 ordinal-only imports (283 core platform and 68 graphics). This supports a native component with graphics and networking dependencies. Neither live communication nor a running local service, a shared browser interface or an authorized external API is established by the import table.
 
+An aggregate review of the existing structural Lua catalog found 42 of 42 screen modules with message-receiver assignments and subscription-method references; the corresponding widget counts are 35 of 38 and 34 of 38. Screen and widget groups contain 258 of 397 send-method references and 177 of 216 subscription-method references. Of 122 combined latitude/longitude table-key reads, 66 occur in screen modules. Speed and gear reads remain confined to listener modules. This supports a message-oriented navigation UI, without establishing a call graph, live values or an external data contract.
+
+Five of seven fixed Internet Maps resource/configuration basenames occur as terminated string literals in the native binary's read-only data section; six checked native MCA HMI resource basenames do not occur. This is component-level linkage, not a file-open trace. A separate logical inventory contains 15 DataServer-domain entries with no exact basename duplicates outside that subtree; the provider and relationship to vehicle data remain unresolved.
+
 ## Cloud apps and browser
 
 Manufacturer documentation establishes internet-delivered OEM apps and an embedded browser engine used by those apps. Contemporary reporting describes a curated partner ecosystem and backend delivery. The ordinary browser is limited, and it is not established that a page opened through it has the same privileges as an OEM app. No public P3 SDK or supported sideload path was identified.
