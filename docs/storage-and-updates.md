@@ -6,6 +6,8 @@ A logical donor inventory contains 55,374 entries in several HDD-named data grou
 
 A [community donor lead](../SOURCES.md#community-donor-lead) describes a 2016 V40 backup as a raw disk image. The inspected inventory instead describes a logical fileset. Its reported compressed size is broadly consistent with the earlier lead, but byte-for-byte identity, complete disk coverage, exact hardware/software revision and redistribution rights have not been established. The source chain is credited without distributing the archive.
 
+All inventoried HTML/XHTML, JavaScript and CSS filenames belong to the digital manual domain. Of 1,133 non-manual entries, 891 belong to the native Internet Maps resource group. A separate data-server-named group has 15 entries and is dominated by navigation content; its executable provider remains unidentified. Another configuration-named group has 20 tiny XML entries (13–45 bytes each) and two INI files. Six inspected XML specimens were root-only placeholders; the remaining entries are inventory-only. No app manifest or installed runtime is established by these observations.
+
 ## Navigation assets
 
 Static examination of resource containers established indexed references into compressed graphics streams and an image resource with 32 JPEGs. Ordinary localization/resource SQLite databases passed structural checks. These findings describe data formats and are not evidence of a general executable loader.
