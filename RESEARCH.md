@@ -12,6 +12,7 @@ There is positive evidence of two distinct original application integration mech
 | Selected local web sample | 20/20 ZIP CRC and inventory sizes matched; seven pages reference an OEM host object | Original bytes not redistributed; no third-party privilege inferred |
 | Manual configuration | 85 model/locale combinations; 54,241 file count reconciled | Content metadata, not a general application manifest |
 | Native component | Embedded PE version metadata identifies MCA Internet Map and HERE; PE32 SH-4 DLL, CE-target 5.0; 189/189 structurally parsed Lua chunks | Embedded self-identification, not independent vendor verification or a live interface |
+| Host and message evidence | 11 matching OEM object declarations; 189/189 Lua relative path/size matches; 44 message-category labels predominantly constants | No host implementation, callable API or real-car data established |
 | Navigation assets | Resource-index and image/container observations, SQLite integrity checks; a seven-file navigation resource group structurally reconciled | Original archive bytes and runtime not independently verified |
 | [Navigation HMI containers](docs/navigation-resource-formats.md) | 1,192 active symbol records, 760/760 indexed images validated, 31 localization blocks with 2,106 identifiers | Resource architecture, not an executable, app loader or public API |
 | Original app connectivity | Stock online radio observed in scoped normal use; browser limitations; encrypted communication | No payload inspection or backend authorization inferred |
