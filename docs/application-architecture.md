@@ -34,6 +34,10 @@ An aggregate review of the existing structural Lua catalog found 42 of 42 screen
 
 Five of seven fixed Internet Maps resource/configuration basenames occur as terminated string literals in the native binary's read-only data section; six checked native MCA HMI resource basenames do not occur. This is component-level linkage, not a file-open trace. A separate logical inventory contains 15 DataServer-domain entries with no exact basename duplicates outside that subtree; the provider and relationship to vehicle data remain unresolved.
 
+A bounded cross-literal comparison of 200 selected structural Lua identifiers with the native DLL found 32 exact, complete NUL-separated ASCII strings, all in the read-only data section. Seven of those identifiers have recorded table-key reads in Lua, and none of the complete message-category prefix strings matched. This strengthens the component-level native/Lua association, not a call graph, an identified data provider or a callable API.
+
+[HERE's contemporary announcement](https://www.here.com/learn/blog/location-services-for-more-drivers-here-partners-with-volvo) independently identifies HERE Automotive Cloud as a provider of location services for Volvo Sensus Connect in 2014. This is consistent with the embedded product and company metadata already observed in the donor navigation component. The announcement describes the original service, not current backend availability or custom-app access.
+
 ## Cloud apps and browser
 
 Manufacturer documentation establishes internet-delivered OEM apps and an embedded browser engine used by those apps. Contemporary reporting describes a curated partner ecosystem and backend delivery. The ordinary browser is limited, and it is not established that a page opened through it has the same privileges as an OEM app. No public P3 SDK or supported sideload path was identified.
