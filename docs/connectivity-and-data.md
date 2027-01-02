@@ -16,6 +16,8 @@ Candidate fields for an original research dashboard include battery SOC, trip fu
 
 A public V60 DBC inventory had 32 message declarations and 101 signal declarations in two identical-source forks, without named D6 HV/DPF candidates in the inspected set. It is separate from the IHU route; no mappings or physical reads were enabled.
 
+For historical supplier evidence and research implementations, see [supplier vehicle-data API research](supplier-vehicle-api-research.md). These are not P3 interfaces.
+
 ## Acceptance
 
 Native feasibility requires at least one documented, permitted, vehicle-originated field with provenance, units, freshness and variant validation in a separately approved context. A browser page displaying external data, an OEM screen, or a mock does not meet this requirement.
