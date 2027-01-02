@@ -38,6 +38,12 @@ Five of seven fixed Internet Maps resource/configuration basenames occur as term
 
 Manufacturer documentation establishes internet-delivered OEM apps and an embedded browser engine used by those apps. Contemporary reporting describes a curated partner ecosystem and backend delivery. The ordinary browser is limited, and it is not established that a page opened through it has the same privileges as an OEM app. No public P3 SDK or supported sideload path was identified.
 
+## Official remote-data alternative (not an IHU app)
+
+[Volvo's Location API documentation](https://developer.volvocars.com/apis/location/v1/overview/) describes eligibility for Volvo On Call-equipped model years 2010–2024 and end-of-trip location updates, not continuous position. The indexed manufacturer documentation was accessible in search; direct reopening returned a sign-in notice. Separate Connected Vehicle and Energy API endpoint eligibility must be checked individually.
+
+[Home Assistant's Volvo integration](https://www.home-assistant.io/integrations/volvo) documents vehicle support starting with model year 2010, conditional on model, year and region, and periodic cloud polling. Candidate read-only data include fuel quantity, odometer, battery state and estimated range where supported. This does not establish availability on a particular P3 hybrid, high-rate telemetry, a native IHU signal contract or custom application execution. The integration also offers controls; these are outside this project's read-only scope. Volvo's [connected-services retirement notice](https://www.volvocars.com/uk/support/topic/3dfde34564514717c0a8015113d79a83/) specifically warns of connected-service loss for affected model years 2016 and earlier after the cellular network phase-out. A usable infotainment Wi-Fi connection does not itself establish remote telematics availability. No account, cloud request, integration installation or vehicle test was performed for this research.
+
 ## Research boundary
 
 The local manual runtime, native navigation and cloud apps may have different privilege contexts, ABIs, loaders and policies. No test of package acceptance, host access, or security controls is presented. The desktop prototype is a separate original implementation.
