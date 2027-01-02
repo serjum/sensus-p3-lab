@@ -7,6 +7,7 @@ Independent research into Volvo P3 Sensus Connect infotainment, with a focus on 
 ## Start here
 - [Research findings](RESEARCH.md): evidence and limitations
 - [Hardware and runtime](HARDWARE.md)
+- [Embedded automotive development and emulation](docs/embedded-automotive-development.md)
 - [Application architecture](docs/application-architecture.md)
 - [Storage, updates and service media](docs/storage-and-updates.md)
 - [Connectivity and vehicle data](docs/connectivity-and-data.md)
