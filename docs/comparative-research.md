@@ -2,6 +2,7 @@
 
 | Project | Main scope | Relevance to P3 |
 |---|---|---|
+| [retroIHU / OpenMoose](retroihu-research.md) | Community-reported NR-1V P3 emulation | Direct P3 research lead; source release and exact variant compatibility not verified |
 | [OpenIHU](https://github.com/x119/OpenIHU) | SPA/CMA app SDK and community | General SDK/test architecture, not a compatible runtime |
 | [SPAppstore](https://github.com/aaayd/SPAppstore) | SPA app manager | Catalog, integrity and rollback design; no P3 port |
 | [Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus) | Unofficial phone projection application for SPA-generation IHU revisions | Useful interface design comparator, not a P3 port |
