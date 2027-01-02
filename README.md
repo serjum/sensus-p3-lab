@@ -10,6 +10,7 @@ Independent research into Volvo P3 Sensus Connect infotainment, with a focus on 
 - [Application architecture](docs/application-architecture.md)
 - [Storage, updates and service media](docs/storage-and-updates.md)
 - [Connectivity and vehicle data](docs/connectivity-and-data.md)
+- [Navigation content and route exports](docs/navigation-content-export.md)
 - [Comparable projects](docs/comparative-research.md)
 - [Roadmap](ROADMAP.md), [sources](SOURCES.md), [contribution policy](CONTRIBUTING.md)
 - [Disclaimer](DISCLAIMER.md) and [security reporting](SECURITY.md)
