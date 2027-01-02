@@ -6,6 +6,8 @@ The MY2016 manufacturer manual and regulatory material identify Mitsubishi Elect
 
 A period service-manual reproduction describes NetFront 4.2 and IHU integration with MS-CAN and MOST. A directly inspected navigation component in a logical donor has a PE32 SH-4 header and Windows CE target fields. This supports that component's target ABI, not a definitive statement about the complete unit, every CPU, or the browser process. The presence of a file alone is not proof it ran on the donor.
 
+A December 2026 independent P3 community report describes an NR204 test unit with a dual SH-4A SoC and Windows Embedded Compact 7, alongside a custom QEMU emulator. See [retroIHU research](docs/retroihu-research.md) for the reported identity, independent component/catalog corroboration and reproduction limits. This does not yet confirm the exact installed V60 D6 runtime.
+
 OpenIHU and SPAppstore target SPA/CMA, with ARM/Windows CE and Qt/QML-specific integrations. Shared manufacturer/product naming does not establish compatibility.
 
 Next: identify the exact revision through ordinary documentation or labels obtained with permission; seek official runtime/API reference; independently qualify a representative isolated bench environment before proposing hardware work.
